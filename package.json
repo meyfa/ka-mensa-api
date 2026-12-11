@@ -35,7 +35,7 @@
   },
   "dependencies": {
     "@fastify/cors": "11.4.3",
-    "fastify": "5.12.8",
+    "fastify": "5.12.9",
     "fs-adapters": "7.0.2",
     "group-items": "4.0.0",
     "ka-mensa-fetch": "5.0.1",
