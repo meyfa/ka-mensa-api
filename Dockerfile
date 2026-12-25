@@ -1,4 +1,4 @@
-FROM node:24.23.0-alpine AS base
+FROM node:24.24.0-alpine AS base
 
 
 FROM base AS build
